@@ -1,6 +1,8 @@
 # dec4-in-focus
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-181C24)](https://make.fun/bounty/news-image-20261204)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/Dhairya-web/dec4-in-focus/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/Dhairya-web/dec4-in-focus/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Entry for Make.fun's **"Sum up 4 December's world news in one image"** bounty (`news-image-20261204`).
